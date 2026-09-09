@@ -1,6 +1,6 @@
 # 📄 AI Resume Analyzer
 
-An interactive web application that analyzes resumes and provides useful feedback to help students and job seekers improve their resumes and check their suitability for a particular job.
+An interactive web application that analyzes resumes and provides useful feedback to help students and job seekers improve their resumes and evaluate their suitability for a particular job.
 
 ## 🚀 Features
 
@@ -25,7 +25,7 @@ An interactive web application that analyzes resumes and provides useful feedbac
 - Python
 - Streamlit
 - PyPDF2
-- Regular Expressions (re)
+- Regular Expressions (`re`)
 
 ## 📁 Project Structure
 
@@ -36,7 +36,16 @@ AI-Resume-Analyzer/
 ├── resume_parser.py
 ├── utils.py
 ├── requirements.txt
-└── README.md
+├── README.md
+│
+└── screenshots/
+    ├── 01_home.png
+    ├── 02_analysis.png
+    ├── 03_strengths.png
+    ├── 04_job-matching.png
+    ├── 05_skills-suggestions.png
+    └── 06_report.png
+```
 
 ## ▶️ How to Run
 
@@ -65,5 +74,31 @@ python -m streamlit run app.py
 2. Enter your name.
 3. Upload your resume in PDF format.
 4. Enter a job description.
-5. Review your resume score, matching skills, missing skills, and recommendations.
+5. Review your resume score, detected skills, strengths, areas for improvement, matching skills, missing skills, and job-specific recommendations.
 6. Download the complete analysis report.
+
+## 📸 Screenshots
+
+### 🏠 Home & Resume Upload
+
+![Home](screenshots/01_home.png)
+
+### 📊 Resume Analysis
+
+![Resume Analysis](screenshots/02_analysis.png)
+
+### 💪 Resume Strengths
+
+![Resume Strengths](screenshots/03_strengths.png)
+
+### 🎯 Job Matching
+
+![Job Matching](screenshots/04_job-matching.png)
+
+### 🛠️ Skills & Suggestions
+
+![Skills and Suggestions](screenshots/05_skills-suggestions.png)
+
+### 📑 Analysis Report
+
+![Analysis Report](screenshots/06_report.png)
