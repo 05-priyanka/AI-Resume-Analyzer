@@ -100,5 +100,12 @@ python -m streamlit run app.py
 ![Skills and Suggestions](screenshots/05_skills-suggestions.png)
 
 ### 📑 Analysis Report
+## 🚀 Live Demo
+
+Try the deployed application here:
+
+**[AI Resume Analyzer – Live Demo](https://ai-resume-analyzer-mc7ffdfpjhz5p3n7tbncah.streamlit.app/)**
+
+Explore the application by uploading your resume and reviewing the AI-powered analysis.
 
 ![Analysis Report](screenshots/06_report.png)
